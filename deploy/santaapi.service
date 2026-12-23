@@ -1,0 +1,25 @@
+[Unit]
+Description=SantaApi Telegram bot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=santaapi
+Group=santaapi
+WorkingDirectory=/opt/SantaApi
+ExecStart=/opt/SantaApi/.venv/bin/python -m santa
+Restart=on-failure
+RestartSec=8
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/SantaApi/data
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+
+[Install]
+WantedBy=multi-user.target
