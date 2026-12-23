@@ -129,7 +129,7 @@ async def run(prompt=False, check=False):
             db.close()
 
 
-if __name__ == "__main__":
+def main():
     os.umask(0o077)
     parser = argparse.ArgumentParser(description="SantaApi")
     parser.add_argument("--prompt", action="store_true", help="Ввести токен на один запуск")
@@ -145,3 +145,7 @@ if __name__ == "__main__":
         raise SystemExit(f"Telegram недоступен ({type(ex).__name__}). Проверьте сеть и токен.") from None
     except KeyboardInterrupt:
         pass
+
+
+if __name__ == "__main__":
+    main()

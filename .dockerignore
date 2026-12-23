@@ -1,0 +1,13 @@
+*
+!requirements.txt
+!santa/
+!santa/*.py
+!assets/
+!assets/*.jpg
+!main.py
+!backup.py
+**/__pycache__/
+**/*.pyc
+**/.env
+**/*.key
+**/*.sqlite*

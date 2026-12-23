@@ -387,3 +387,10 @@ class Santa:
             protect_content=True,
             reply_markup=kb(rows),
         )
+
+
+# Some hosts previously auto-selected this module as the entry point.
+if __name__ == "__main__":
+    from .__main__ import main
+
+    main()
